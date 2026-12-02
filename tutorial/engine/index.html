@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="format-detection" content="telephone=no">
 <meta name="description" content="免费开源的本地端侧 AI 引擎插件合集：Transformers、llama.cpp、KoboldCpp、Ollama、LM Studio、AnythingLLM、Dify、RKLLM 与 GPT-SoVITS、OmniVoice、Qwen-TTS、VoxCPM 等语音合成整合包。">
-<meta name="theme-color" content="#f5f8ff" data-theme-color>
+<meta name="theme-color" content="#fbfaf8" data-theme-color>
 <meta property="og:type" content="website">
 <meta property="og:title" content="本地端侧AI引擎插件指引 - MewCo-AI Studio">
 <meta property="og:description" content="免费开源的本地端侧 AI 引擎插件合集：Transformers、llama.cpp、KoboldCpp、Ollama、LM Studio、AnythingLLM、Dify、RKLLM 与 GPT-SoVITS、OmniVoice、Qwen-TTS、VoxCPM 等语音合成整合包。">
@@ -56,8 +56,8 @@
     <div class="nav-actions">
       <a class="nav-gh" href="https://github.com/MewCo-AI/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg><span>GitHub</span></a>
       <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换深色或浅色模式" aria-pressed="false">
-        <span class="theme-opt theme-sun" aria-hidden="true">☀️</span>
-        <span class="theme-opt theme-moon" aria-hidden="true">🌙</span>
+        <span class="theme-opt theme-sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
+        <span class="theme-opt theme-moon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></span>
       </button>
       <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">
         <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -69,11 +69,15 @@
 <main id="main">
 <section class="page-hero">
   <div class="container page-hero-inner">
-    <div class="breadcrumb"><a href="../../index.html">首页</a><span class="sep">/</span><a href="../../project/index.html">项目一览</a><span class="sep">/</span><span class="current">本地端侧AI引擎插件指引</span></div>
 
-    <h1 class="">让 AI 留在本地，<br><span class="grad">把数据握在自己手中</span></h1>
-    <p class="page-hero-lead">在硬件条件充足的情况下，可采用本地部署 AI 的方案，具有低延迟、低风险、低依赖、低漏洞、低限制、低成本的优势。下述插件均为免费开源项目，不仅支持对接 AI 助手，也支持对接第三方软件，或遵循开源协议自由二次开发。</p>
-    <div class="article-actions"><a class="btn btn-ghost" href="https://github.com/MewCo-AI/" target="_blank" rel="noopener"><span>GitHub 开源社区</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg></a><a class="btn btn-soft" href="../../project/asstcomm/index.html"><span>查看更新日志</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <h1>本地端侧 AI 引擎插件指引</h1>
+    <p class="page-hero-lead">本地部署可以减少网络依赖，把数据留在自己的设备里。下面收录的插件均为免费开源项目，可对接 AI 助手，也可独立使用或二次开发。</p>
+    <dl class="spec-strip">
+      <div><dt>资源类型</dt><dd>本地大模型插件合集</dd></div>
+      <div><dt>获取方式</dt><dd>免费开源</dd></div>
+      <div><dt>部署方式</dt><dd>本地运行与独立使用</dd></div>
+    </dl>
+    <div class="article-actions"><a class="btn btn-ghost" href="https://github.com/MewCo-AI/" target="_blank" rel="noopener"><span>GitHub 开源社区</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg></a><a class="btn btn-soft" href="../../project/asstcomm/index.html"><span>查看更新日志</span></a></div>
   </div>
 </section><section class="article-section">
   <div class="container article-layout">
@@ -82,9 +86,9 @@
 <p class="article-intro"><strong>把大模型装进自己的电脑、开发板甚至手机。</strong>本地端侧 AI 引擎让语音识别、对话、视觉理解与语音合成都能在本地闭环完成，既降低延迟，也让隐私数据不必离开设备。本页收录经社区验证的开源框架与整合包，持续更新。</p>
 <div class="callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5v.5"/></svg><div><strong>版本尾注：</strong>C 表示社区版，L 表示 Linux 版，E 表示已停止服务的探索版。标注多个字母代表可对接多个版本；独立运行的工具会单独注明。下载前请确认硬件、系统与版本要求。</div></div>
 
-<h2 id="why">为什么选择本地端侧 AI 引擎</h2>
+<h2 id="why">为什么选择本地部署</h2>
 <p>云端 API 方便，但长期使用会受网络、费用与隐私约束。只要硬件条件允许，本地部署能让 AI 助手真正成为“自己的助手”。</p>
-<div class="feature-grid"><div class="feature-item"><span class="num">01</span><div><strong>低延迟</strong><span class="desc">模型在本机或局域网内推理，省去公网往返，语音对话的响应更即时。</span></div></div><div class="feature-item"><span class="num">02</span><div><strong>低风险</strong><span class="desc">对话、图片与文档无需上传云端，敏感数据始终留在自己的设备里。</span></div></div><div class="feature-item"><span class="num">03</span><div><strong>低依赖</strong><span class="desc">离线也能运行，不受网络波动、服务限流或接口变更影响。</span></div></div><div class="feature-item"><span class="num">04</span><div><strong>低成本</strong><span class="desc">一次部署长期使用，无需按 Token 付费，适合高频日常使用。</span></div></div></div>
+<div class="feature-grid"><div class="feature-item"><div><strong>低延迟</strong><span class="desc">模型在本机或局域网内推理，省去公网往返，语音对话的响应更即时。</span></div></div><div class="feature-item"><div><strong>低风险</strong><span class="desc">对话、图片与文档无需上传云端，敏感数据始终留在自己的设备里。</span></div></div><div class="feature-item"><div><strong>低依赖</strong><span class="desc">离线也能运行，不受网络波动、服务限流或接口变更影响。</span></div></div><div class="feature-item"><div><strong>低成本</strong><span class="desc">一次部署长期使用，无需按 Token 付费，适合高频日常使用。</span></div></div></div>
 
 <h2 id="llm">本地文本 / 视觉大模型框架</h2>
 <p>这一类框架负责“思考”：运行语言模型与视觉语言模型，并通过 OpenAI 兼容接口与 AI 助手连接。入门可选整合包，追求性能与可控性则推荐原生 llama.cpp 系框架。</p>
@@ -223,8 +227,9 @@
   <div class="container">
     <div class="cta-panel reveal">
       <div class="cta-copy">
-        <h2>让本地 AI 引擎，<br>为你的助手注入灵魂</h2>
-        <p>所有框架与整合包均开源免费。欢迎在 GitHub 交流部署经验，或到 B 站观看配套配置教程。</p>
+          <h2>观看配置教程</h2>
+          <p>插件均为免费开源项目，配置过程有配套视频。</p>
+        
         <div class="cta-links"><a href="https://ifdian.net/a/maplemiro" target="_blank" rel="noopener">支持我们</a><a href="mailto:mewcoai@foxmail.com">技术支持邮箱</a><a href="../../project/index.html">返回项目一览</a></div>
       </div>
       <div class="cta-actions">
@@ -266,8 +271,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <div>© 2026 MewCo-AI 枫云智能工作室<span class="sep">·</span>开源公益项目<span class="sep">·</span>让 AI 乐趣融入美好生活</div>
-      <div class="footer-motto">科技之花应自由绽放 / 为文明进步铺设舞台</div>
+      <div>© 2026 MewCo-AI 枫云智能工作室</div>
     </div>
   </div>
 </footer>
