@@ -19,7 +19,7 @@
       btn.setAttribute('title', dark ? '当前：深色模式，点击切换浅色' : '当前：浅色模式，点击切换深色');
     });
     var meta = document.querySelector('meta[name="theme-color"][data-theme-color]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#191918' : '#fbfaf8');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#070e18' : '#ffffff');
   }
 
   function setTheme(theme) {
